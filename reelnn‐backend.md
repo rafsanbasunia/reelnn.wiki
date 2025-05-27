@@ -1,3 +1,6 @@
+# Welcome to the reelnn wiki!
+This wiki aims to provide better documentation about installation and deployment of reelnn-backend.
+
 # reelnn-backend
 ## 🛠️ Deployment
 ### 1. Config Setup
@@ -11,7 +14,7 @@
 
 ### 2. Deployment
 #### 2.1 Local Deployment
-- Create a virtual environment using venv. [[How to?](https://chatgpt.com/share/683617aa-b114-8001-b539-4c6db2eaceca)](https://chatgpt.com/share/683617aa-b114-8001-b539-4c6db2eaceca)
+- Create a virtual environment using venv. [How to?](https://chatgpt.com/share/683617aa-b114-8001-b539-4c6db2eaceca)
 - **Install dependencies** in your virtual environment.
    ```bash
    pip install -r requirements.txt
