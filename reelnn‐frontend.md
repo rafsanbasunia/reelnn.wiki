@@ -1,5 +1,5 @@
 # Welcome to the reelnn wiki!
-This wiki aims to provide better documentation about installation and deployment of reelnn-backend.
+This wiki aims to provide better documentation about installation and deployment of reelnn-frontend.
 
 # reelnn (frontend)
 
