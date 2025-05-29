@@ -21,7 +21,8 @@ You have to setup your backend first. This section provides detailed instruction
 
 
 #### Optional Variables
-- `MULTI_TOKENS` = Add bot tokens to speed up downloading files via web. Example Usage:
+- `MULTI_TOKENS` = Add bot tokens to speed up downloading and streaming files via web.
+- Make sure you've added the bots in your `AUTH_CHAT` group/groups. Example Usage:
 ```bash
 MULTI_TOKENS = {
      1: "BOT_TOKEN_1_HERE",
