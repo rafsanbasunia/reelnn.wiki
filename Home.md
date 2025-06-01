@@ -5,3 +5,4 @@ This wiki aims to provide better documentation about installation and deployment
 2. [Deployment Guide For reelnn Backend](https://github.com/rafsanbasunia/reelnn/wiki/reelnn%E2%80%90backend)
 3. [Setup Frontend Config Variables](https://github.com/rafsanbasunia/reelnn/wiki/3.-Setup-Frontend-Config-Variables)
 4. [Deployment Guide For reelnn Frontend](https://github.com/rafsanbasunia/reelnn/wiki/reelnn%E2%80%90frontend)
+5. [Frequently-Asked-Questions](https://github.com/rafsanbasunia/reelnn/wiki/Frequently-Asked-Questions)
