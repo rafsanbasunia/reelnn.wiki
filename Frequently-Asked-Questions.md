@@ -1,11 +1,11 @@
 
-## 🎬 1. What is **reelnn**?
+## 1. What is **reelnn**?
 
 **reelnn** (pronounced *reel-inn*) is a full-stack entertainment web application that lets users stream and access videos **directly from Telegram** 📲. You don’t need separate storage for your content — just upload videos to your channel, and let **reelnn** work its magic ✨.
 
 ---
 
-## 🚀 2. How do I deploy?
+## 2. How do I deploy?
 
 **reelnn** has two parts:
 
@@ -31,7 +31,7 @@ The backend is a Python application that:
 
 ---
 
-## 🌐 3. I’ve deployed both. Now what?
+## 3. I’ve deployed both. Now what?
 
 🎉 **Congrats!** Head over to your deployed frontend in the browser.
 You’ll likely see an empty homepage — that’s normal.
@@ -42,7 +42,7 @@ You’ll likely see an empty homepage — that’s normal.
 
 ---
 
-## 📤 4. Where to upload movies/shows?
+## 4. Where to upload movies/shows?
 
 **reelnn** needs 3 types of chat/channel IDs.
 If you’re wondering where to upload your content — it’s the `AUTH_CHAT`. 🔑
@@ -60,7 +60,7 @@ If you’re wondering where to upload your content — it’s the `AUTH_CHAT`. �
 
 ---
 
-## ❗ 5. I’m uploading files, but some give errors — why?
+## 5. I’m uploading files, but some give errors — why?
 
 That’s **completely normal** ✅
 **reelnn** uses **TMDB** to fetch metadata. If TMDB doesn’t recognize the movie/show, it **won’t be added** to your site.
@@ -71,7 +71,7 @@ That’s **completely normal** ✅
 
 ---
 
-## 📺 6. Streaming or Downloading Issues?
+## 6. Streaming or Downloading Issues?
 
 Streaming can be unstable due to **Telegram Bot API** limits.
 If your site gets too much traffic or users stream heavily, the bot may hit the dreaded:
