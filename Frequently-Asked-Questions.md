@@ -86,7 +86,7 @@ Some brilliant minds (see credits in the README 🙌) found a workaround:
 * ✅ **Create multiple bots**
 * ✅ Add each one to your `AUTH_CHAT` group/channel
 * ✅ Promote them as **admins**
-* ✅ Add their tokens to the `MULTI_CLIENT` variable
+* ✅ Add their tokens to the `MULTI_TOKENS` variable
 
 These bots **share the load** and reduce the chances of floodwait errors 🧠.
 
