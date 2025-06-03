@@ -95,7 +95,7 @@ These bots **share the load** and reduce the chances of floodwait errors 🧠.
 
 ## 6. Fix Search
 
-reelnn uses MongoDB `Atlas Search` to get search results. To show search results, you have to create a index for both movies and shows. Follow these steps to create atlas search index:
+reelnn uses MongoDB `Atlas Search` to get search results. To show search results, you have to create an index for both movies and shows. Follow these steps to create atlas search index:
 
 ### Movie Search Index
 
