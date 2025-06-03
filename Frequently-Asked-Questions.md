@@ -93,3 +93,80 @@ These bots **share the load** and reduce the chances of floodwait errors 🧠.
 > ⚠️ This is **not a permanent fix**, just a clever workaround.
 > **reelnn** is designed for **small-scale use** — like with friends and family 👨‍👩‍👧‍👦 — so this method is usually sufficient.
 
+## 6. Fix Search
+
+reelnn uses MongoDB `Atlas Search` to get search results. To show search results, you have to create a index for both movies and shows. Follow these steps to create atlas search index:
+
+### Movie Search Index
+
+- 1. Open MongoDB Atlas Dashboard and open your cluster.
+- 2. Select Atlas Search ( On Left Menu ).
+- 3. Click Create Search Index.
+- 4. Select Atlas Search
+- 5. Type `movies` in the **Index Name**.
+- 6. Expand `movies_db` and select movies
+- 7. Select JSON Editor for Configuration Method
+- 8. Click Next
+- 9. Copy and Paste the bellow code and click Next to Create Search Index:
+```json
+{
+  "analyzer": "lucene.english",
+  "searchAnalyzer": "lucene.english",
+  "mappings": {
+    "dynamic": false,
+    "fields": {
+      "title": {
+        "analyzer": "lucene.english",
+        "type": "string"
+      }
+    }
+  },
+  "storedSource": {
+    "include": [
+      "mid",
+      "title",
+      "poster_path",
+      "release_date",
+      "vote_count",
+      "vote_average"
+    ]
+  }
+}
+```
+
+### Shows Search Index
+
+- 1. Open MongoDB Atlas Dashboard and open your cluster.
+- 2. Select Atlas Search ( On Left Menu ).
+- 3. Click Create Search Index.
+- 4. Select Atlas Search
+- 5. Type `shows` in the **Index Name**.
+- 6. Expand `shows_db` and select shows
+- 7. Select JSON Editor for Configuration Method
+- 8. Click Next
+- 9. Copy and Paste the bellow code and click Next to Create Search Index:
+```json
+{
+  "analyzer": "lucene.english",
+  "searchAnalyzer": "lucene.english",
+  "mappings": {
+    "dynamic": false,
+    "fields": {
+      "title": {
+        "analyzer": "lucene.english",
+        "type": "string"
+      }
+    }
+  },
+  "storedSource": {
+    "include": [
+      "sid",
+      "title",
+      "poster_path",
+      "release_date",
+      "vote_count",
+      "vote_average"
+    ]
+  }
+}
+```
